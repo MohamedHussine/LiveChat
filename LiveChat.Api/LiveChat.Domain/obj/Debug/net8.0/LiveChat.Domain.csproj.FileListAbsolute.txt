@@ -1,0 +1,11 @@
+D:\ITI 4month\NewProjects\Task\LiveChat\LiveChat\LiveChat.Api\LiveChat.Domain\bin\Debug\net8.0\LiveChat.Domain.deps.json
+D:\ITI 4month\NewProjects\Task\LiveChat\LiveChat\LiveChat.Api\LiveChat.Domain\bin\Debug\net8.0\LiveChat.Domain.dll
+D:\ITI 4month\NewProjects\Task\LiveChat\LiveChat\LiveChat.Api\LiveChat.Domain\bin\Debug\net8.0\LiveChat.Domain.pdb
+D:\ITI 4month\NewProjects\Task\LiveChat\LiveChat\LiveChat.Api\LiveChat.Domain\obj\Debug\net8.0\LiveChat.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\ITI 4month\NewProjects\Task\LiveChat\LiveChat\LiveChat.Api\LiveChat.Domain\obj\Debug\net8.0\LiveChat.Domain.AssemblyInfoInputs.cache
+D:\ITI 4month\NewProjects\Task\LiveChat\LiveChat\LiveChat.Api\LiveChat.Domain\obj\Debug\net8.0\LiveChat.Domain.AssemblyInfo.cs
+D:\ITI 4month\NewProjects\Task\LiveChat\LiveChat\LiveChat.Api\LiveChat.Domain\obj\Debug\net8.0\LiveChat.Domain.csproj.CoreCompileInputs.cache
+D:\ITI 4month\NewProjects\Task\LiveChat\LiveChat\LiveChat.Api\LiveChat.Domain\obj\Debug\net8.0\LiveChat.Domain.dll
+D:\ITI 4month\NewProjects\Task\LiveChat\LiveChat\LiveChat.Api\LiveChat.Domain\obj\Debug\net8.0\refint\LiveChat.Domain.dll
+D:\ITI 4month\NewProjects\Task\LiveChat\LiveChat\LiveChat.Api\LiveChat.Domain\obj\Debug\net8.0\LiveChat.Domain.pdb
+D:\ITI 4month\NewProjects\Task\LiveChat\LiveChat\LiveChat.Api\LiveChat.Domain\obj\Debug\net8.0\ref\LiveChat.Domain.dll
